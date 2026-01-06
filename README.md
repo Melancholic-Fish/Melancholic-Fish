@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+I'm an all-round game developer based nowhere for now.
+
+Right now i am doing a few persnal projects.
+
+My main tech stack is c# and c++. Mostly used software is unity, ue5, blender and procreate, but i am of course in terms with Adobe if needed.
+
+It's a new repo, because old one was too messy and i am not a fun of cleaning that, for now most of the new projects will be private.
 <!--
 **Melancholic-Fish/Melancholic-Fish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
