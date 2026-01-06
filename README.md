@@ -2,7 +2,7 @@
 
 I'm an all-round game developer based nowhere for now.
 
-Right now i am doing a few persnal projects.
+Right now i am doing a few personal projects.
 
 My main tech stack is c# and c++. Mostly used software is unity, ue5, blender and procreate, but i am of course in terms with Adobe if needed.
 
